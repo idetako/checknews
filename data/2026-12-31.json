@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "generated_at": "2026-12-31T03:49:26+00:00",
+  "generated_at": "2026-12-31T03:50:40+00:00",
   "failed_sources": [],
   "categories": [
     {
@@ -56,17 +56,17 @@
           "date_only": false
         },
         {
-          "title": "Claude Codeのサブエージェントは白紙で始まると思っていたら、自分の発言まで届いていた",
-          "url": "https://qiita.com/parsetree/items/4bc6a4fe34365dc2180b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-          "source": "Qiita",
-          "published": "2026-12-30T07:10:48+09:00",
+          "title": "AIエージェントと2ヶ月、毎朝の新聞とラジオを作り続けた制作記",
+          "url": "https://zenn.dev/miyu9muses/articles/production-diary-2026",
+          "source": "Zenn",
+          "published": "2026-12-31T00:33:02+00:00",
           "date_only": false
         },
         {
-          "title": "【年末総括】AIエージェント創成期をふりかえろう！ 2023〜2026年のハイライトまとめ",
-          "url": "https://qiita.com/minorun365/items/3086a0256dd118caade6?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-          "source": "Qiita",
-          "published": "2026-12-30T00:59:22+09:00",
+          "title": "マルチエージェント本番化の技術書4選",
+          "url": "https://zenn.dev/makitech/articles/20261231_book_ref",
+          "source": "Zenn",
+          "published": "2026-12-31T00:03:39+00:00",
           "date_only": false
         }
       ]
