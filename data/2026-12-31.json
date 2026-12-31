@@ -1,0 +1,191 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T03:49:26+00:00",
+  "failed_sources": [],
+  "categories": [
+    {
+      "id": "product",
+      "name": "モデル・製品",
+      "items": [
+        {
+          "title": "60 of our biggest announcements in 2026",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+          "source": "Google AI",
+          "published": "2026-12-29T15:00:00+00:00",
+          "date_only": false
+        },
+        {
+          "title": "The latest AI news we announced in December 2026",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+          "source": "Google AI",
+          "published": "2026-12-29T15:00:00+00:00",
+          "date_only": false
+        },
+        {
+          "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+          "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+          "source": "The Verge",
+          "published": "2026-12-30T06:00:48-05:00",
+          "date_only": false
+        }
+      ]
+    },
+    {
+      "id": "dev",
+      "name": "開発者向け",
+      "items": [
+        {
+          "title": "How LLMs work, an intuitive and visual guide",
+          "url": "https://www.jonathanlhuang.com/llms/",
+          "source": "Hacker News",
+          "published": "2026-12-30T16:38:29+00:00",
+          "date_only": false
+        },
+        {
+          "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+          "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+          "source": "GitHub Blog",
+          "published": "2026-12-29T16:00:00+00:00",
+          "date_only": false
+        },
+        {
+          "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+          "url": "https://github.com/colombo-77/trapman",
+          "source": "Hacker News",
+          "published": "2026-12-29T11:30:35+00:00",
+          "date_only": false
+        },
+        {
+          "title": "Claude Codeのサブエージェントは白紙で始まると思っていたら、自分の発言まで届いていた",
+          "url": "https://qiita.com/parsetree/items/4bc6a4fe34365dc2180b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+          "source": "Qiita",
+          "published": "2026-12-30T07:10:48+09:00",
+          "date_only": false
+        },
+        {
+          "title": "【年末総括】AIエージェント創成期をふりかえろう！ 2023〜2026年のハイライトまとめ",
+          "url": "https://qiita.com/minorun365/items/3086a0256dd118caade6?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+          "source": "Qiita",
+          "published": "2026-12-30T00:59:22+09:00",
+          "date_only": false
+        }
+      ]
+    },
+    {
+      "id": "research",
+      "name": "研究・論文",
+      "items": [
+        {
+          "title": "Dedicated cryptanalysis safeguards for Gemini",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+          "source": "Google DeepMind",
+          "published": "2026-12-27T14:50:31+00:00",
+          "date_only": false
+        },
+        {
+          "title": "How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System",
+          "url": "https://arxiv.org/abs/2612.45484",
+          "source": "arXiv",
+          "published": "2026-12-30T00:00:00-05:00",
+          "date_only": true
+        },
+        {
+          "title": "TeamworkBench: A Paradigm-Agnostic Benchmark for Multi-Agent Collaboration in Minecraft",
+          "url": "https://arxiv.org/abs/2612.45869",
+          "source": "arXiv",
+          "published": "2026-12-30T00:00:00-05:00",
+          "date_only": true
+        },
+        {
+          "title": "ExecSafe: Benchmarking and Verifying Code Interpreter Agent Safety Beyond Harmless Outcomes",
+          "url": "https://arxiv.org/abs/2612.46545",
+          "source": "arXiv",
+          "published": "2026-12-30T00:00:00-05:00",
+          "date_only": true
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "name": "セキュリティ",
+      "items": [
+        {
+          "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+          "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+          "source": "The Hacker News",
+          "published": "2026-12-31T07:47:50+05:30",
+          "date_only": false
+        },
+        {
+          "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+          "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+          "source": "The Hacker News",
+          "published": "2026-12-31T06:44:13+05:30",
+          "date_only": false
+        },
+        {
+          "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+          "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+          "source": "BleepingComputer",
+          "published": "2026-12-29T14:17:32-05:00",
+          "date_only": false
+        },
+        {
+          "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+          "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+          "source": "The Verge",
+          "published": "2026-12-30T09:28:47-05:00",
+          "date_only": false
+        },
+        {
+          "title": "The year AI hacked it all",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+          "source": "The Verge",
+          "published": "2026-12-30T07:00:00-05:00",
+          "date_only": false
+        }
+      ]
+    },
+    {
+      "id": "business",
+      "name": "ビジネス・規制",
+      "items": [
+        {
+          "title": "SpaceX used Anthropic AI to train Grok",
+          "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+          "source": "Hacker News",
+          "published": "2026-12-30T18:09:34+00:00",
+          "date_only": false
+        },
+        {
+          "title": "Why Anthropic is a bad company",
+          "url": "https://osano.ai/words/anthropic-is-evil",
+          "source": "Hacker News",
+          "published": "2026-12-29T18:35:08+00:00",
+          "date_only": false
+        },
+        {
+          "title": "How to get the AI pop-ups in your Google Docs to go away",
+          "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+          "source": "TechCrunch",
+          "published": "2026-12-30T15:27:00+00:00",
+          "date_only": false
+        },
+        {
+          "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+          "source": "The Verge",
+          "published": "2026-12-30T08:00:00-05:00",
+          "date_only": false
+        },
+        {
+          "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+          "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+          "source": "TechCrunch",
+          "published": "2026-12-30T00:02:26+00:00",
+          "date_only": false
+        }
+      ]
+    }
+  ]
+}
