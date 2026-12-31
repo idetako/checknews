@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "generated_at": "2026-12-31T03:50:40+00:00",
+  "generated_at": "2026-12-31T04:06:55+00:00",
   "failed_sources": [],
   "categories": [
     {
@@ -56,17 +56,17 @@
           "date_only": false
         },
         {
-          "title": "AIエージェントと2ヶ月、毎朝の新聞とラジオを作り続けた制作記",
-          "url": "https://zenn.dev/miyu9muses/articles/production-diary-2026",
+          "title": "脅威モデリングのやり方を、返金する AI エージェントで試してみた",
+          "url": "https://zenn.dev/perdurant_tech/articles/threat-modeling-ai-agent",
           "source": "Zenn",
-          "published": "2026-12-31T00:33:02+00:00",
+          "published": "2026-12-30T23:04:57+00:00",
           "date_only": false
         },
         {
-          "title": "マルチエージェント本番化の技術書4選",
-          "url": "https://zenn.dev/makitech/articles/20261231_book_ref",
-          "source": "Zenn",
-          "published": "2026-12-31T00:03:39+00:00",
+          "title": "Claude Codeのサブエージェントは白紙で始まると思っていたら、自分の発言まで届いていた",
+          "url": "https://qiita.com/parsetree/items/4bc6a4fe34365dc2180b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+          "source": "Qiita",
+          "published": "2026-12-30T07:10:48+09:00",
           "date_only": false
         }
       ]
